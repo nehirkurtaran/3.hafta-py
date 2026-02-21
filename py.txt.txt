@@ -1,0 +1,83 @@
+1.kısım-main.py
+f= open("turkmenistan.txt", 'r',encoding='utf-8')
+print(f.read())
+
+with open("turkmenistan.txt", "w") as f:
+    f.write("nasiba")
+try:
+  f=open("turkmenistan.txt","x")
+except:
+  print('böyle bir dosya mevcut başka bir isim dene')
+
+isimler=['eren','nasiba','guncha','gulsenem','ırmak']
+for isim in isimler:
+    print(isim)
+
+szl={
+'isim':'ali',
+'yas':20,
+'cinsiyet':'erkek',
+'d_yeri':'samsun'
+}
+for i in szl.values():
+    print(i)
+
+print(szl['isim'])
+
+-------------
+
+2.kısım-abc
+ogrenciler=[{
+'isim':'ali',
+'yas':20,
+'cinsiyet':'erkek',
+'d_yeri':'samsun'
+},
+{
+'isim':'ayşe',
+'yas':18,
+'cinsiyet':'kadın',
+'d_yeri':'istanbul'
+},
+{
+'isim':'veli',
+'yas':23,
+'cinsiyet':'erkek',
+'d_yeri':'kars'
+
+},
+{
+'isim':'ali',
+'yas':28,
+'cinsiyet':'erkek',
+'d_yeri':'erzurum'
+}]
+
+-------------
+3.kısım-xyz
+from abc import *
+s=''
+for i in ogrenciler:
+    if i['cinsiyet']=='kadın' and i['yas']<20:
+        s=i
+print(s)
+print(type(s))
+s=str(s)
+print(type(s))
+with open("turkmenistan.txt", "w",encoding='utf-8') as f:
+    f.write(s)
+
+-------------
+
+4.kısım-trc2
+from trc import *
+sayac=0
+for bilgi in bilgiler:
+    sayac+=1
+    try:
+        print(bilgi['status'])
+    except:
+       pass
+    print(sayac)
+
+
